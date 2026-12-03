@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "primeira-camada-site",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "ORDERS",
+      "database_name": "primeira-camada-orders",
+      "database_id": "SUBSTITUIR_APOS_CRIAR_D1",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

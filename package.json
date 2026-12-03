@@ -1,0 +1,14 @@
+{
+  "name": "primeira-camada-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply primeira-camada-orders --local",
+    "db:migrate:remote": "wrangler d1 migrations apply primeira-camada-orders --remote"
+  },
+  "devDependencies": {
+    "wrangler": "4.170.0"
+  }
+}
