@@ -12,7 +12,7 @@
     {
       "binding": "ORDERS",
       "database_name": "primeira-camada-orders",
-      "database_id": "SUBSTITUIR_APOS_CRIAR_D1",
+      "database_id": "5331f72d-1cbb-4e6f-bfc9-d6591316d314",
       "migrations_dir": "migrations"
     }
   ]
