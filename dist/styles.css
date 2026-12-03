@@ -92,12 +92,29 @@
 .product-price small { color: #69717a; font-size: .875rem; }
 .product-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding-top: 34px; }
 .product-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; }
+.catalog-section { padding: 88px 0 94px; background: #fff; }
+.catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.catalog-card { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); background: #fff; border-radius: 5px; overflow: hidden; box-shadow: 0 12px 34px #170d2c0a; }
+.catalog-card figure { margin: 0; background: #edf0f1; }
+.catalog-card figure img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.catalog-card figcaption { padding: 9px 14px; color: #e7f2f3; background: #170d2c; font-size: .78rem; line-height: 1.45; }
+.catalog-card > div { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 23px; }
+.catalog-kicker { color: #087e91; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .075em; }
+.catalog-card h3 { margin: 7px 0 13px; font-size: 1.42rem; }
+.catalog-card > div > p:not(.catalog-kicker) { color: var(--muted); font-size: .9375rem; }
+.catalog-card ul { margin: 18px 0 22px; color: #4c5961; font-size: .875rem; }
+.catalog-card .button { margin-top: auto; }
+.catalog-note { max-width: 1050px; margin-top: 26px; padding-left: 16px; border-left: 3px solid var(--cyan); color: var(--muted); font-size: .875rem; }
+@media (max-width: 920px) { .catalog-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 680px) {
   .lamp-photo { max-width: 430px; justify-self: center; }
   .product-gallery { grid-template-columns: 1fr; gap: 14px; padding-top: 25px; }
   .product-gallery img { aspect-ratio: 16 / 11; }
   .product-price { grid-template-columns: 1fr; }
   .product-price strong { grid-row: auto; grid-column: auto; margin: 5px 0; }
+  .catalog-section { padding: 55px 0 59px; }
+  .catalog-grid { grid-template-columns: 1fr; gap: 18px; }
+  .catalog-card { max-width: 480px; width: 100%; margin-inline: auto; }
 }
 
 /* Os mínimos intrínsecos de selects, ficheiros e tabs não alargam a grelha móvel. */
